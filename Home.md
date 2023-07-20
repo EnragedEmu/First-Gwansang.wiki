@@ -1,1 +1,3 @@
-Welcome to the First-Gwansang wiki!
+위키는 다음 용도로 활용합니다:\n
+* 누가 뭐 하고 있는지 확인용\n
+* 회의록\n
